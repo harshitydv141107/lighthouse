@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="assets/headland.jpg" type="image/jpeg">
+  <title>North Sound | Coastal field guide</title>
+  <style>
+* {box-sizing:border-box}
+html {background:#f7f5eb;color:#173f40}
+body {margin:0;font-family:Arial,Helvetica,sans-serif}
+header,main,footer {max-width:1232px;margin:auto;padding-inline:clamp(20px,5vw,70px)}
+header,footer,.sectionhead {display:flex;justify-content:space-between;align-items:center}
+header {height:82px;border-bottom:1px solid #bfc6b9}
+a {color:inherit;text-decoration:none}
+.brand,h1,h2,h3,footer {font-family:Georgia,serif}
+.brand {font-size:28px;font-weight:bold;letter-spacing:-1.4px}
+.brand span,h1 em {color:#ab5639}
+.nav {font-weight:bold;font-size:14px;padding:12px 0}
+.hero {display:grid;grid-template-columns:.88fr 1.12fr;align-items:center;gap:5%;padding:70px 0;border-bottom:1px solid #aab7a9}
+.label,small,figcaption {font:700 11px/1.5 'Courier New',monospace;letter-spacing:1.3px}
+.label {color:#854728;margin:0}
+.rule::before {content:'';display:inline-block;width:23px;height:2px;background:currentColor;vertical-align:middle;margin-right:10px}
+h1,h2,h3 {font-weight:normal}
+h1 {font-size:clamp(60px,6.5vw,94px);line-height:.96;letter-spacing:-.055em;margin:24px 0}
+.dek,.cardbody p:not(.label) {color:#465b54;font-size:16px;line-height:1.6}
+.dek {max-width:375px}
+.btn {display:inline-block;background:#1e4947;color:white;padding:15px 20px;font-size:14px;font-weight:bold;margin-top:10px}
+.btn:hover {background:#31615d}
+figure {margin:0;border:1px solid #aab5a8;padding:8px;background:#eeeddf}
+img {display:block;width:100%;height:auto}
+figure img {height:320px;object-fit:cover}
+figcaption {display:flex;align-items:center;gap:10px;padding:10px 3px 1px;font-size:10px;letter-spacing:.4px}
+figcaption span {margin-left:auto}
+figcaption b {color:#94472f}
+.sectionhead {align-items:end;margin:38px 0 22px}
+h2 {font-size:44px;letter-spacing:-2px;margin:6px 0 0}
+.cards {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+article {border:1px solid #b9c2b4;background:#f1f1e6}
+article img {height:155px;object-fit:cover}
+.cardbody {padding:21px}
+h3 {font-size:29px;letter-spacing:-1px;margin:12px 0}
+summary {cursor:pointer;font-size:14px;font-weight:bold;padding:12px 0}
+footer {border-top:1px solid #b9c2b4;margin-top:55px;padding-block:23px;font-size:20px}
+a:focus-visible,summary:focus-visible {outline:3px solid #a34729;outline-offset:3px}
+
+@media (max-width: 740px) {
+  header {height:66px}
+  .brand {font-size:24px}
+  .hero {grid-template-columns:minmax(0,1fr);gap:28px;padding:36px 0}
+  figure img {height:auto}
+  .cards {grid-template-columns:minmax(0,1fr)}
+  article img {height:auto;aspect-ratio:2.3;object-fit:cover}
+  footer {gap:12px;flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<header><a class="brand" href="./"><span aria-hidden="true">✴</span> North Sound</a><a class="nav" href="#index">Field index ↘</a></header>
+<main>
+  <section class="hero">
+    <div><p class="label rule">THE COASTAL FIELD GUIDE</p>
+      <h1>Notes from<br>the <em>coast.</em></h1>
+      <p class="dek">A field journal of beacons, shifting tides, and the landscapes at the water’s edge.</p>
+      <a class="btn" href="#index">Explore the field index &nbsp; ↓</a>
+    </div>
+    <figure><img src="assets/headland.jpg" width="900" height="540" fetchpriority="high" alt="A striped lighthouse above a rocky headland, with the sun low over the sea."><figcaption><b>FIG. 01</b> The headland light <span>PLATE I</span></figcaption></figure>
+  </section>
+  <section id="index">
+    <div class="sectionhead"><div><p class="label rule">THE COLLECTION</p><h2>Field index</h2></div><small>03 ENTRIES</small></div>
+    <div class="cards">
+      <article>
+        <img src="assets/headland.jpg" width="900" height="540" loading="lazy" alt="">
+        <div class="cardbody"><p class="label">NO. 01 &nbsp;/&nbsp; BEACONS</p>
+          <h3>The headland light</h3><p>A familiar silhouette on a weathered stretch of coast.</p>
+          <details><summary>Field note</summary><p>Look for the painted band around the tower. Against a pale sky, that strip of colour makes the beacon easier to pick out from the cliffs.</p></details>
+        </div>
+      </article>
+      <article>
+        <img src="assets/tides.jpg" width="540" height="324" loading="lazy" alt="">
+        <div class="cardbody"><p class="label">NO. 02 &nbsp;/&nbsp; SHORELINES</p>
+          <h3>Reading the tideline</h3><p>Trace the fine boundary between high water and dry land.</p>
+          <details><summary>Field note</summary><p>A ribbon of dried wrack traces the reach of an earlier tide. Farther down the beach, wet sand catches the sky in a narrow band of silver.</p></details>
+        </div>
+      </article>
+      <article>
+        <img src="assets/islands.jpg" width="540" height="324" loading="lazy" alt="">
+        <div class="cardbody"><p class="label">NO. 03 &nbsp;/&nbsp; LANDSCAPES</p>
+          <h3>Islands in profile</h3><p>Distant ridgelines shift with each turn along the path.</p>
+          <details><summary>Field note</summary><p>Two islands can appear to share a single ridge. Walk a little farther and a seam of bright water opens between them.</p></details>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+<footer>✴ &nbsp; North Sound <small>A COASTAL FIELD JOURNAL</small></footer>
+</body>
+</html>

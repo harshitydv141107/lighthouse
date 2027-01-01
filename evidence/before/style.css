@@ -1,0 +1,37 @@
+* {box-sizing:border-box}
+html {background:#f7f5eb;color:#173f40}
+body {margin:0;font-family:Arial,Helvetica,sans-serif}
+header,main,footer {max-width:1232px;margin:auto;padding-inline:clamp(20px,5vw,70px)}
+header,footer,.sectionhead {display:flex;justify-content:space-between;align-items:center}
+header {height:82px;border-bottom:1px solid #bfc6b9}
+a {color:inherit;text-decoration:none}
+.brand,h1,h2,h3,footer {font-family:Georgia,serif}
+.brand {font-size:28px;font-weight:bold;letter-spacing:-1.4px}
+.brand span,h1 em {color:#ab5639}
+.nav {font-weight:bold;font-size:14px;padding:12px 0}
+.hero {display:grid;grid-template-columns:.88fr 1.12fr;align-items:center;gap:5%;padding:70px 0;border-bottom:1px solid #aab7a9}
+.label,small,figcaption {font:700 11px/1.5 'Courier New',monospace;letter-spacing:1.3px}
+.label {color:#ac9d86;margin:0}
+.rule::before {content:'';display:inline-block;width:23px;height:2px;background:currentColor;vertical-align:middle;margin-right:10px}
+h1,h2,h3 {font-weight:normal}
+h1 {font-size:clamp(60px,6.5vw,94px);line-height:.96;letter-spacing:-.055em;margin:24px 0}
+.dek,.cardbody p:not(.label) {color:#465b54;font-size:16px;line-height:1.6}
+.dek {max-width:375px}
+.btn {display:inline-block;background:#1e4947;color:white;padding:15px 20px;font-size:14px;font-weight:bold;margin-top:10px}
+.btn:hover {background:#31615d}
+figure {margin:0;border:1px solid #aab5a8;padding:8px;background:#eeeddf}
+img {display:block;width:100%;height:auto}
+figure img {height:320px;object-fit:cover}
+figcaption {display:flex;align-items:center;gap:10px;padding:10px 3px 1px;font-size:10px;letter-spacing:.4px}
+figcaption span {margin-left:auto}
+figcaption b {color:#94472f}
+.sectionhead {align-items:end;margin:38px 0 22px}
+h2 {font-size:44px;letter-spacing:-2px;margin:6px 0 0}
+.cards {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+article {border:1px solid #b9c2b4;background:#f1f1e6}
+article img {height:155px;object-fit:cover}
+.cardbody {padding:21px}
+h3 {font-size:29px;letter-spacing:-1px;margin:12px 0}
+summary {cursor:pointer;font-size:14px;font-weight:bold;padding:12px 0}
+footer {border-top:1px solid #b9c2b4;margin-top:55px;padding-block:23px;font-size:20px}
+a:focus-visible,summary:focus-visible {outline:3px solid #a34729;outline-offset:3px}

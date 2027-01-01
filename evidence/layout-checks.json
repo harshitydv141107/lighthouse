@@ -1,0 +1,50 @@
+[
+  {
+    "viewport": 320,
+    "contentWidth": 320,
+    "openNotes": 3,
+    "indexReached": true
+  },
+  {
+    "viewport": 360,
+    "contentWidth": 360,
+    "openNotes": 3,
+    "indexReached": true
+  },
+  {
+    "viewport": 390,
+    "contentWidth": 390,
+    "openNotes": 3,
+    "indexReached": true
+  },
+  {
+    "viewport": 412,
+    "contentWidth": 412,
+    "openNotes": 3,
+    "indexReached": true
+  },
+  {
+    "viewport": 740,
+    "contentWidth": 740,
+    "openNotes": 3,
+    "indexReached": true
+  },
+  {
+    "viewport": 741,
+    "contentWidth": 741,
+    "openNotes": 3,
+    "indexReached": true
+  },
+  {
+    "viewport": 768,
+    "contentWidth": 768,
+    "openNotes": 3,
+    "indexReached": true
+  },
+  {
+    "viewport": 1280,
+    "contentWidth": 1280,
+    "openNotes": 3,
+    "indexReached": true
+  }
+]
